@@ -1,0 +1,1 @@
+# https-github.com-roundcube-roundcubemail-blob-master-config-defaults.inc.php
